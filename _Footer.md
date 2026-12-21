@@ -1,0 +1,1 @@
+Generated from [`docs/wiki/`](https://github.com/hisham-CSS/GameEngineFramework/blob/master/docs/wiki) by `scripts/wiki.py`. Edits made here are overwritten: change the page in the repository and open a pull request. What is built and what is next lives only in the [roadmap](https://github.com/hisham-CSS/GameEngineFramework/blob/master/docs/ROADMAP.md).
