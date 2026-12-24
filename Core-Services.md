@@ -270,7 +270,6 @@ public:
 
 - In the native Vulkan player, mode drawing and `DrainExitRequest` are never reached. [Frame lifecycle](Frame-Lifecycle) explains why.
 - `Window::getWidth` and `Window::getHeight` return the size at creation. Use `getFramebufferSize`.
-- `EventBus` has no publisher. See [ECS and scenes](ECS-and-Scene).
 - `LogSystem::ResetForTest` also turns console output off.
 
 ## Changing this system
